@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#F5F4EF</color>
+    <color name="window_dark">#0B1016</color>
+    <color name="widget_bg">#E6121A24</color>
+    <color name="widget_text">#FFFFFFFF</color>
+    <color name="widget_sub">#B3CBD5E1</color>
+    <color name="widget_income">#4ADE80</color>
+    <color name="widget_expense">#F87171</color>
+    <color name="widget_accent">#34D399</color>
+</resources>

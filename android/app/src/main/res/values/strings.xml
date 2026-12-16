@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WalletMe</string>
+    <string name="developer">Himang_dg</string>
+    <string name="widget_desc">Saldo &amp; pengeluaran periode ini</string>
+</resources>
