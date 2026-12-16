@@ -6,7 +6,26 @@
 <p align="center">Aplikasi pencatat keuangan pribadi yang <b>offline</b>, ringan, dan bertema gelap.<br>
 Dibuat oleh <b>Himang_dg</b> · <a href="https://s.id/himang">s.id/himang</a></p>
 
----
+
+
+<div align="center">
+<h3>Support Me</h3>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://paypal.me/DogGhozt" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/paypal/default.svg" width="52" height="40" alt="PayPal" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://tako.id/himang" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.icons8.com/?size=100&id=13013&format=png&color=000000" width="52" height="40" alt="Tako" />
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
+
 
 ## Isi repositori
 
@@ -91,3 +110,11 @@ WalletME tidak mengirim data ke mana pun. Versi Android tidak meminta izin inter
 ## Pembuat
 
 **Himang_dg** — dukung pengembangan dan kenali pembuatnya di **[s.id/himang](https://s.id/himang)**.
+
+---
+
+<p align="right">
+  <a href="#top">
+    <img src="https://img.icons8.com/?size=100&id=114041&format=png" alt="Back to top" width="70" height="70">
+  </a>
+</p>
