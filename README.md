@@ -118,3 +118,6 @@ WalletME tidak mengirim data ke mana pun. Versi Android tidak meminta izin inter
     <img src="https://img.icons8.com/?size=100&id=114041&format=png" alt="Back to top" width="70" height="70">
   </a>
 </p>
+<p align="center">
+  Dibuat dengan ❤️ oleh <strong>HIMANG</strong>
+</p>
